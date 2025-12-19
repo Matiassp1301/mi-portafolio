@@ -1,0 +1,59 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Portafolio - Matías Saenz</title>
+    <!-- Fuente -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Iconos (GitHub / LinkedIn) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- CSS propio -->
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+
+<body>
+    <header class="header">
+        <nav class="social-nav">
+            <a href="https://github.com/Matiassp1301" target="_blank" aria-label="GitHub">
+                <i class="fab fa-github"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/matias-saenz-861705296/" target="_blank" aria-label="LinkedIn">
+                <i class="fab fa-linkedin-in"></i>
+            </a>
+        </nav>
+    </header>
+
+    <main class="hero">
+        <section class="hero-text">
+            <h1 class="hero-title">
+                Bienvenido
+                <span class="hero-underline"></span>
+            </h1>
+
+            <h2 class="hero-subtitle">Soy Matías Saenz</h2>
+
+            <p class="hero-description">
+                Desarrollador Web con experiencia en proyectos reales de gestión
+                y soluciones digitales.
+            </p>
+
+            <span class="hero-bottom-line"></span>
+        </section>
+
+        <section class="hero-image">
+            <div class="image-bg">
+                <!-- Cambia el nombre del archivo a la imagen que tengas en static/img -->
+                <img src="{% static 'img/pc16bitsBW.png' %}" alt="Computadora retro">
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>© 2025 Matías Saenz. Todos los derechos reservados.</p>
+    </footer>
+</body>
+
+</html>
